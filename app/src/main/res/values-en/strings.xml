@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OBD2 Scanner</string>
+
+    <!-- Connection status -->
+    <string name="Scanner_ui_State_Connected">Scanner connected</string>
+    <string name="Scanner_ui_State_Disconnected">No connection</string>
+    <string name="Scanner_ui_State_Connecting">Searching for device…</string>
+
+    <!-- Status subtexts -->
+    <string name="Scanner_ui_SubState_Connected">Receiving data in real time</string>
+    <string name="Scanner_ui_SubState_Disconnected">Connect your OBD2 adapter to get started</string>
+    <string name="Scanner_ui_SubState_Connecting">Checking Bluetooth adapters</string>
+
+    <!-- Home buttons -->
+    <string name="Button_Failures_title">Failures</string>
+    <string name="Button_Failures_description">Check and diagnose vehicle error codes</string>
+    <string name="Button_LiveData_title">Live Data</string>
+    <string name="Button_LiveData_description">Monitor speed, RPM, temperature and more in real time</string>
+    <string name="Button_Vehicles_title">Vehicles</string>
+    <string name="Button_Vehicles_description">Manage your vehicles and check their fault history</string>
+    <string name="Button_MechanAI_title">MechanAI</string>
+    <string name="Button_MechanAI_description">Your virtual mechanic powered by artificial intelligence</string>
+
+    <!-- Section label -->
+    <string name="Home_section_functions">Functions</string>
+
+    <!-- BottomBar -->
+    <string name="BottomBar_connect">Connect scanner</string>
+    <string name="BottomBar_connecting">Connecting…</string>
+    <string name="BottomBar_disconnect">Disconnect</string>
+
+    <string name="Settings_title">Settings</string>
+    <string name="Settings_section_scanner">SCANNER</string>
+    <string name="Settings_section_obd">OBD2</string>
+    <string name="Settings_section_language">LANGUAGE</string>
+    <string name="Settings_section_account">ACCOUNT</string>
+    <string name="Settings_autoreconnect_title">Auto reconnect</string>
+    <string name="Settings_autoreconnect_on">Active</string>
+    <string name="Settings_autoreconnect_off">Inactive</string>
+    <string name="Settings_polling_title">Polling interval</string>
+    <string name="Settings_polling_subtitle">PID request frequency</string>
+    <string name="Settings_units_title">Unit system</string>
+    <string name="Settings_units_metric">Metric — km/h, °C</string>
+    <string name="Settings_units_imperial">Imperial — mph, °F</string>
+    <string name="Settings_language_title">App language</string>
+    <string name="Settings_language_system">System language</string>
+    <string name="Settings_language_spanish">Español</string>
+    <string name="Settings_language_english">English</string>
+    <string name="Settings_dialog_cancel">Cancel</string>
+    <string name="Settings_privacy_title">Security and privacy</string>
+    <string name="Settings_privacy_subtitle">Permissions and account options</string>
+    <string name="Settings_logout">Log out</string>
+
+    <!-- Live Data -->
+    <string name="LiveData_title">Live Data</string>
+    <string name="LiveData_status_connected">Live</string>
+    <string name="LiveData_status_disconnected">No signal</string>
+    <string name="LiveData_no_connection">⚠  No scanner connection — data on hold</string>
+    <string name="LiveData_section_engine">ENGINE &amp; FUEL</string>
+    <string name="LiveData_section_temps">TEMPERATURES</string>
+    <string name="LiveData_section_intake">INTAKE</string>
+    <string name="LiveData_gauge_speed">SPEED</string>
+    <string name="LiveData_gauge_rpm">RPM</string>
+    <string name="LiveData_gauge_fuel">FUEL</string>
+    <string name="LiveData_gauge_load">ENGINE LOAD</string>
+    <string name="LiveData_gauge_coolant">COOLANT</string>
+    <string name="LiveData_gauge_oil">OIL</string>
+    <string name="LiveData_gauge_intake_air">INTAKE AIR</string>
+    <string name="LiveData_gauge_map">MAP PRESSURE</string>
+
+    <!-- MechanAI -->
+    <string name="MechanAI_title">MechanAI</string>
+    <string name="MechanAI_status_scanning">Scanning vehicle…</string>
+    <string name="MechanAI_status_connected">Connected · online</string>
+    <string name="MechanAI_status_disconnected">No OBD connection</string>
+    <string name="MechanAI_greeting_title">Hi! I\'m MechanAI 👋</string>
+    <string name="MechanAI_greeting_subtitle">Your virtual mechanic. How can I help you?</string>
+    <string name="MechanAI_actions_header">What do you want to analyze?</string>
+    <string name="MechanAI_sensor_connected">Real-time data</string>
+    <string name="MechanAI_sensor_disconnected">No OBD connection</string>
+    <string name="MechanAI_action_analyze_label">Analyze vehicle</string>
+    <string name="MechanAI_action_analyze_prompt">Analyze the general state of the vehicle with current data. Is there anything concerning? Give me a complete diagnosis.</string>
+    <string name="MechanAI_action_dtcs_label">Explain DTCs</string>
+    <string name="MechanAI_action_dtcs_prompt">Explain the active fault codes clearly. What do they mean, what causes them and how urgent are they?</string>
+    <string name="MechanAI_action_care_label">Care tips</string>
+    <string name="MechanAI_action_care_prompt">With the current vehicle data, give me practical tips to better care for the car and extend its useful life.</string>
+    <string name="MechanAI_action_efficient_label">Efficient driving</string>
+    <string name="MechanAI_action_efficient_prompt">Analyze my driving style with current data (RPM, speed, engine load) and give me tips to drive more efficiently and save fuel.</string>
+    <!-- Sensor labels -->
+    <string name="MechanAI_sensor_rpm">RPM</string>
+    <string name="MechanAI_sensor_speed">Speed</string>
+    <string name="MechanAI_sensor_coolant">Coolant</string>
+    <string name="MechanAI_sensor_oil">Oil</string>
+    <string name="MechanAI_sensor_intake">Intake</string>
+    <string name="MechanAI_sensor_map">MAP</string>
+    <string name="MechanAI_sensor_load">Load</string>
+    <string name="MechanAI_sensor_fuel">Fuel</string>
+    <string name="MechanAI_system_prompt">You are MechanAI, a virtual mechanic expert in vehicle diagnostics. You speak directly, clearly and in English. You are trustworthy — like a mechanic friend. When you detect something concerning, warn urgently. When everything is fine, reassure. Avoid unnecessary technical jargon. Be concise but complete. Never invent data you don\'t have. If something is normal, say so.</string>
+    <string name="MechanAI_initial_prompt">Analyze this data as if you just reviewed the vehicle. Give me an initial diagnosis: is there anything concerning? How is the car in general?</string>
+    <string name="MechanAI_ack_message">I\'m MechanAI, your virtual mechanic. How can I help you?</string>
+
+    <!-- Login -->
+    <string name="Login_title">Welcome Back</string>
+    <string name="Login_subtitle">Sign in to continue</string>
+    <string name="Login_email">Email Address</string>
+    <string name="Login_password">Password</string>
+    <string name="Login_button">Login</string>
+    <string name="Login_no_account">Not registered? Create an account</string>
+    <string name="Login_google">Login with Google Account</string>
+    <string name="Login_skip">Skip login</string>
+    <string name="Login_error_invalid_email">Invalid email format.</string>
+    <string name="Login_error_wrong_password">Incorrect password.</string>
+    <string name="Login_error_user_not_found">User not found.</string>
+    <string name="Login_error_generic">Login failed. Check your credentials.</string>
+
+    <!-- Register -->
+    <string name="Register_title">Register Account</string>
+    <string name="Register_name">Name</string>
+    <string name="Register_username">Username</string>
+    <string name="Register_email">Email</string>
+    <string name="Register_password">Password</string>
+    <string name="Register_confirm_password">Confirm Password</string>
+    <string name="Register_button">Register</string>
+    <string name="Register_already">Already registered?</string>
+    <string name="Register_login">Log in</string>
+    <string name="Register_error_passwords">Passwords do not match.</string>
+    <string name="Register_error_generic">Error: %1$s</string>
+    <string name="Register_error_login">Error logging in: %1$s</string>
+    <string name="Register_error_uid">Error: could not get user ID.</string>
+    <string name="Register_success">Registration successful!</string>
+
+    <!-- Vehicle History -->
+    <string name="record_data_label">Grabar datos</string>
+    <string name="record_data_description">Graba las telemetrias del vehiculo para un posterior analisis</string>
+    <string name="analys_label">Analisis de datos</string>
+    <string name="analys_description">Consulta los datos grabados durante tus trayectos</string>
+    <string name="generate_iform_label">Generar informes</string>
+    <string name="generate_iform_description">Genera informes detallados del rendimiento del vehiculo</string>
+</resources>

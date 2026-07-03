@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema principal de la app (al que vuelve después del Splash) -->
+    <style name="Theme.OBD2Scanner" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- Aquí puedes añadir personalizaciones del tema si quieres -->
+    </style>
+
+    <!-- Tema del Splash Screen -->
+    <style name="Theme.OBD2Scanner.Splash" parent="Theme.SplashScreen">
+        <!-- Color de fondo del splash -->
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+
+        <!-- Tu logo en el centro -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo_obd_scanner</item>
+
+        <!-- Duración corta para pasar rápido a tu Compose Splash -->
+        <item name="windowSplashScreenAnimationDuration">200</item>
+
+        <!-- Después del splash, cambia al tema principal de la app -->
+        <item name="postSplashScreenTheme">@style/Theme.OBD2Scanner</item>
+    </style>
+</resources>
